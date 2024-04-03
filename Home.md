@@ -2,6 +2,7 @@
 
 ## Website
 
+it's where all of the repository's information/insights will be displayed
 
 ## Commits classification model
 
