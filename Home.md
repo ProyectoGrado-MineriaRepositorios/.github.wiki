@@ -1,8 +1,9 @@
 # What we are working on:
 
-- Main page
+## Website
 
-- Commits classification model
 
-- Call Graph
+## Commits classification model
+
+## Call Graph
 
